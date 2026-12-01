@@ -25,7 +25,7 @@
 </header>
 <main id="main">
 <h1>Soporte de Kilomi</h1>
-<p>Kilomi es un cuaderno de kilometraje de trabajo para iPhone. Aquí tienes cómo escribirnos y las respuestas a lo que más se pregunta.</p>
+<p>Kilomi es un cuaderno de kilometraje de trabajo para iPhone. Necesita iOS 27 o posterior. Aquí tienes cómo escribirnos y las respuestas a lo que más se pregunta.</p>
 <h2 id="contacto">Contacto</h2>
 <p>Escribe a <a href="mailto:rafa.perez.apps@gmail.com">rafa.perez.apps@gmail.com</a>.</p>
 <p>Para ayudarte antes, indica el modelo de iPhone, la versión de iOS y la versión de Kilomi (Ajustes de Kilomi → Acerca de → Versión), y cuenta qué esperabas que pasara y qué pasó. No hace falta que envíes tus trayectos ni tu ubicación.</p>
@@ -34,49 +34,65 @@
 <nav aria-label="Preguntas frecuentes">
 <ul>
 <li><a href="#ubicacion">Permiso de ubicación</a></li>
+<li><a href="#localidad">Anotar la localidad</a></li>
 <li><a href="#no-empieza">El trayecto no empieza</a></li>
-<li><a href="#carplay">Widget en CarPlay</a></li>
+<li><a href="#carplay">CarPlay: app y widget</a></li>
 <li><a href="#atajos">Inicio automático con Atajos</a></li>
+<li><a href="#pausa">Pausar el inicio automático</a></li>
 <li><a href="#limite">Límite gratuito y compra única</a></li>
 <li><a href="#restaurar">Restaurar la compra</a></li>
 <li><a href="#exportar">Exportar los datos</a></li>
+<li><a href="#dias">Ver por días y unir trayectos</a></li>
 <li><a href="#borrar">Borrar los datos</a></li>
 </ul>
 </nav>
 <h3 id="ubicacion">Permiso de ubicación</h3>
-<p>Kilomi usa la ubicación solo para medir la distancia de los trayectos que tú inicias. Fuera de un trayecto no se registra nada, y los datos no salen de tu iPhone.</p>
+<p>Kilomi usa la ubicación solo para medir la distancia de los trayectos que tú inicias. Fuera de un trayecto no se registra nada. Los datos no salen de tu iPhone, salvo la consulta de la localidad a Apple de la opción «Anotar la localidad», que viene activada y puedes desactivar (ver <a href="#localidad">Anotar la localidad</a>).</p>
 <p>Cuando iOS pregunte, elige «Permitir al usar la app». Si algún día hace falta «Siempre» para iniciar trayectos desde CarPlay con el iPhone bloqueado, la app te avisará.</p>
 <p>Puedes ver cómo está el permiso en Ajustes de Kilomi → Estado, y cambiarlo en los Ajustes del iPhone, en el apartado de Kilomi. Sin permiso de ubicación puedes seguir añadiendo trayectos a mano.</p>
+<h3 id="localidad">Anotar la localidad</h3>
+<p>Viene activado de serie y puedes apagarlo cuando quieras en Ajustes de Kilomi → «Anotar la localidad».</p>
+<p>Con el ajuste activado, al iniciar y al terminar un trayecto Kilomi pregunta a Apple el nombre de la localidad y lo pone como origen o destino si están vacíos. Para eso envía a Apple las coordenadas del punto de inicio y del punto final de cada trayecto grabado, al servicio de mapas de Apple. Los trayectos que añades a mano no envían nada. No se envía nada más (ni la ruta, ni la distancia, ni tus datos) y el desarrollador no recibe esas coordenadas: no hay servidor propio ni cuenta. Apple las trata según su <a href="https://www.apple.com/legal/privacy/" rel="noopener noreferrer">política de privacidad</a>.</p>
+<p>Necesita conexión. Si no la hay, Kilomi vuelve a preguntar cuando abres la app, durante 7 días como mucho. Los lugares recordados tienen prioridad sobre la localidad, y lo que escribes tú nunca se sustituye.</p>
+<p>Con el ajuste apagado, no se envía ninguna ubicación. Más detalle en la <a href="privacidad.html">política de privacidad</a>.</p>
 <h3 id="no-empieza">El trayecto no empieza</h3>
 <p>Abre Ajustes de Kilomi y mira el apartado Estado: indica si la ubicación y las actividades en directo están en orden y si el botón «Iniciar» del widget está listo.</p>
 <p>Kilomi necesita las actividades en directo (Live Activities) para grabar: son lo que permite que la app siga midiendo con el iPhone bloqueado. Si están desactivadas, la app no inicia el trayecto y te lo explica. Actívalas en los ajustes de la app (busca «Actividades en directo»).</p>
 <p>Si has llegado al límite gratuito del mes, tampoco se puede iniciar un trayecto nuevo (ver <a href="#limite">Límite gratuito y compra única</a>).</p>
-<h3 id="carplay">Widget en CarPlay</h3>
-<p>Kilomi no tiene una app propia en CarPlay: lo que se ve en el coche es su widget y la actividad en directo del trayecto.</p>
+<h3 id="carplay">CarPlay: app y widget</h3>
+<p>En el coche, Kilomi ofrece tres cosas: su propia app de CarPlay, un widget y la actividad en directo del trayecto.</p>
+<p><strong>App de CarPlay.</strong> Kilomi tiene su propio icono en la pantalla de inicio de CarPlay. Su pantalla muestra el trayecto en curso, con botones para iniciarlo, terminarlo y cambiar entre trabajo y personal, y el resumen del mes.</p>
+<p><strong>Widget.</strong> Para añadirlo a la pantalla del coche:</p>
 <ol>
 <li>En el iPhone, abre Ajustes → General → CarPlay y toca tu coche.</li>
 <li>Entra en Widgets y añade el widget «Trayecto» de Kilomi.</li>
 <li>En la pantalla del coche, los widgets quedan a la izquierda del Dashboard. Pulsa «Iniciar» al salir y «Terminar» al llegar.</li>
 </ol>
-<p>Los widgets en CarPlay necesitan iOS 26 o posterior, y sus botones, un coche con pantalla táctil.</p>
+<p>Los botones del widget en CarPlay necesitan un coche con pantalla táctil.</p>
 <p>El mismo widget se puede poner en la pantalla de inicio del iPhone: mantén pulsado un hueco libre, toca +, busca Kilomi y elige el widget pequeño.</p>
 <p>Con un trayecto en curso, el widget muestra el tiempo transcurrido. iOS decide cuándo se actualiza un widget, así que la distancia que muestra puede ir con retraso; la distancia al momento está en la actividad en directo (pantalla de bloqueo, Dynamic Island y CarPlay).</p>
 <h3 id="atajos">Inicio automático con Atajos</h3>
 <p>Es opcional. Con una automatización de la app Atajos, el trayecto empieza solo al conectar CarPlay y termina al desconectarlo. Si te basta con el botón del widget o el de la app, no lo necesitas.</p>
-<p>La guía paso a paso está dentro de la app, en Ajustes → Opciones avanzadas → Inicio automático con Atajos. En resumen:</p>
+<p>La guía paso a paso está dentro de la app, en Ajustes → Inicio automático → Cómo configurarlo. Si ves en ella la sección «La forma rápida», Kilomi te da los dos atajos ya hechos: los añades desde los botones «Añadir "Iniciar al conectar CarPlay"» y «Añadir "Terminar al desconectar CarPlay"», abres cada uno en Atajos, tocas «Editar», tocas la flecha azul junto a «CarPlay» y enciendes «Automatización» (llega apagada: mientras no la enciendas, no hace nada).</p>
+<p>Si prefieres hacerlo a mano, en resumen:</p>
 <ol>
-<li>Abre la app Atajos y ve a la pestaña Automatización.</li>
-<li>Toca +, elige CarPlay y después la opción de conectar.</li>
-<li>Deja «Automatización» activado y «Notificaciones» desactivado, para que se ejecute sin preguntarte.</li>
-<li>Toca «Buscar», escribe Kilomi y elige «Iniciar trayecto».</li>
-<li>Toca la flecha de volver: el atajo se guarda solo.</li>
-<li>Repite los pasos eligiendo la opción de desconectar y la acción «Terminar trayecto».</li>
+<li>En la app Atajos, entra en «Automatización» y toca el botón +, abajo, en el centro.</li>
+<li>Toca el campo «Buscar», escribe CarPlay y toca la fila «CarPlay», bajo «Automatización». Aparece un bloque que se ejecuta al conectar.</li>
+<li>Toca la flecha azul a la derecha del bloque: se despliegan dos interruptores. Deja «Automatización» activado y desactiva el segundo («Notificaciones» o «Confirmar antes de ejecutar»), para que se ejecute sin preguntarte.</li>
+<li>Toca «Buscar» otra vez, escribe Kilomi y toca la acción «Iniciar trayecto».</li>
+<li>Toca la flecha de volver, arriba a la izquierda: el atajo se guarda solo.</li>
+<li>Para terminar el trayecto, crea otra automatización igual y elige «desconectar» en el texto azul del bloque, con la acción «Terminar trayecto».</li>
 </ol>
-<p>Si tu coche se conecta por Bluetooth y no tiene CarPlay, elige Bluetooth en lugar de CarPlay y selecciona el coche.</p>
-<p>Si tu coche conecta CarPlay con normalidad, debería funcionar, pero no podemos asegurarlo en todos los coches. Los nombres de los botones pueden variar un poco según la versión de iOS. Con el iPhone bloqueado puede hacer falta el permiso de ubicación «Siempre»; la app te avisará.</p>
+<p>Si tu coche se conecta por Bluetooth y no tiene CarPlay, busca Bluetooth en lugar de CarPlay y toca la fila «Bluetooth»; en el bloque, toca «Cualquier dispositivo» y marca tu coche.</p>
+<p>Si tu coche conecta CarPlay con normalidad, debería funcionar, pero no podemos asegurarlo en todos los coches. Los nombres de los botones pueden variar un poco según la versión de iOS y el activador. Con el iPhone bloqueado puede hacer falta el permiso de ubicación «Siempre»; la app te avisará.</p>
+<h3 id="pausa">Pausar el inicio automático</h3>
+<p>Sirve para los días en que no quieres que conectar con el coche inicie un trayecto, por ejemplo para no gastar los 5 trayectos gratuitos del mes en viajes personales.</p>
+<p>Se apaga en Ajustes → Inicio automático, con el interruptor «Acciones de Atajos y Siri». Con el interruptor apagado («Inicio automático en pausa»), las acciones de Kilomi en Atajos y Siri no inician ni terminan trayectos: ni al conectar o desconectar el coche (CarPlay o Bluetooth), ni por voz, ni al lanzarlas a mano, y no muestran ningún error. Los botones de la app, del widget y de CarPlay siguen funcionando, y los trayectos olvidados se siguen cerrando solos.</p>
+<p>La pausa dura hasta que la reactives: en la pantalla principal queda un aviso con el botón «Reactivar» y el widget muestra un símbolo de pausa. En la pantalla principal el interruptor solo aparece si ya has usado alguna automatización.</p>
 <h3 id="limite">Límite gratuito y compra única</h3>
-<p>Kilomi es gratis hasta 20 trayectos al mes, con todas las funciones. Cuentan todos los trayectos que empiezan en ese mes: de trabajo o personales, grabados o añadidos a mano.</p>
-<p>La versión completa es un único pago, sin suscripción, y no tiene límite de trayectos. Se compra dentro de la app, en Ajustes → Versión completa → Ver versión completa, y se comparte con En familia. No hay cuentas ni registros: la compra va con tu cuenta de Apple.</p>
+<p>Kilomi es gratis hasta 5 trayectos al mes, con todas las funciones. Cuentan todos los trayectos que empiezan en ese mes: de trabajo o personales, grabados o añadidos a mano.</p>
+<p>El límite cuenta los trayectos creados, no los que quedan: si borras un trayecto, borras un día entero o unes varios trayectos, el hueco no se devuelve y siguen contando en ese mes.</p>
+<p>La versión completa es un único pago, sin suscripción, y no tiene límite de trayectos. Se compra dentro de la app, en Ajustes → Versión completa → Ver versión completa, y se comparte con En familia. El precio lo muestra la App Store antes de comprar y depende del país. No hay cuentas ni registros: la compra va con tu cuenta de Apple.</p>
 <p>Aunque llegues al límite, tus trayectos guardados siempre se pueden ver, editar y exportar.</p>
 <p>El pago lo gestiona Apple. Un reembolso se solicita a Apple, en reportaproblem.apple.com; Apple lo explica en <a href="https://support.apple.com/es-es/118223" rel="noopener noreferrer">Solicitar el reembolso de las compras de apps o contenido de Apple</a>.</p>
 <h3 id="restaurar">Restaurar la compra</h3>
@@ -84,12 +100,17 @@
 <p>Si aparece «No hay compras», esa cuenta de Apple no tiene la versión completa: comprueba con qué cuenta has iniciado sesión en el iPhone.</p>
 <h3 id="exportar">Exportar los datos</h3>
 <p>En Trayectos, ve al mes que quieras, toca «Más acciones» y elige «Compartir informe en PDF» o «Compartir informe en CSV». El informe sale del iPhone solo cuando tú lo compartes, y va al destino que elijas.</p>
-<p>El informe incluye los trayectos de trabajo del mes: fecha, origen, destino, distancia, motivo e importe. Los trayectos personales no aparecen.</p>
+<p>El informe incluye los trayectos de trabajo del mes: fecha, origen, destino, distancia, motivo e importe. Los trayectos personales no aparecen. Si en el mismo menú eliges «Ver por» → «Días», el informe sale con una línea por día en lugar de una por trayecto, con los mismos totales.</p>
 <p>El PDF incluye tus datos (nombre, empresa o NIF, vehículo o matrícula) solo si activas «Incluir mis datos en el informe» en Ajustes → Datos del informe. El CSV nunca los incluye.</p>
+<h3 id="dias">Ver por días y unir trayectos</h3>
+<p>En Trayectos, toca «Más acciones» y elige «Ver por» → «Días» para ver el mes día a día. Al tocar un día ves sus trayectos, que puedes editar, y un «Motivo del día» opcional que se guarda en todos los trayectos de trabajo de ese día.</p>
+<p>Para unir trayectos, entra en un día, toca «Acciones del día» (los tres puntos) y elige «Unir trayectos». Marca al menos dos trayectos terminados del mismo tipo (trabajo o personal) y con la misma tarifa. Quedan en un solo trayecto, de la salida del primero a la llegada del último, con las distancias sumadas.</p>
+<p>Antes de confirmar, la app te avisa de lo que cambia: los puntos intermedios se pierden y no se puede deshacer. Un trayecto unido no muestra duración, y el importe del día puede variar un céntimo; si cambia, la app te lo enseña antes de confirmar.</p>
 <h3 id="borrar">Borrar los datos</h3>
-<p>Todos los datos están en tu iPhone; nosotros no tenemos ninguno, así que no hay nada que pedirnos borrar.</p>
+<p>Todos los datos están en tu iPhone; nosotros no tenemos ninguno, así que no hay nada que pedirnos borrar. Mientras «Anotar la localidad» esté activado, Apple recibe las coordenadas de inicio y fin de cada trayecto y las trata según su política (ver <a href="#localidad">Anotar la localidad</a>).</p>
 <ul>
 <li><strong>Un trayecto:</strong> en la lista, deslízalo hacia la izquierda y toca «Borrar» (o mantenlo pulsado y elige «Borrar»). No se puede deshacer.</li>
+<li><strong>Un día entero:</strong> en «Ver por» → «Días», desliza el día hacia la izquierda y toca «Borrar» (o mantenlo pulsado y elige «Borrar día»). Dentro de un día, «Acciones del día» → «Borrar día». Se borran todos los trayectos terminados de ese día, de trabajo y personales; la app pide confirmación y no se puede deshacer.</li>
 <li><strong>Un lugar recordado:</strong> en Ajustes → Lugares recordados, deslízalo hacia la izquierda y toca «Borrar». Borrar un lugar no cambia los trayectos que ya existen.</li>
 <li><strong>Todo:</strong> elimina Kilomi del iPhone. Se borran los datos guardados en el iPhone; las copias de seguridad que hayas hecho antes y los informes que ya hayas compartido siguen existiendo hasta que los borres tú.</li>
 </ul>
