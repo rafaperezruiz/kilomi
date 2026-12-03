@@ -36,6 +36,7 @@
 <li><a href="#location">Location permission</a></li>
 <li><a href="#town">Fill in the town</a></li>
 <li><a href="#wont-start">A trip won’t start</a></li>
+<li><a href="#closing-app">Can I close Kilomi during a trip?</a></li>
 <li><a href="#carplay">CarPlay: app and widget</a></li>
 <li><a href="#shortcuts">Automatic start with Shortcuts</a></li>
 <li><a href="#pause">Pausing automatic start</a></li>
@@ -47,7 +48,7 @@
 </ul>
 </nav>
 <h3 id="location">Location permission</h3>
-<p>Kilomi uses location only to measure the distance of trips that you start. Nothing is recorded outside a trip. The data does not leave your iPhone, except for the town lookup with Apple in the “Fill in the town” option, which is on by default and you can turn off (see <a href="#town">Fill in the town</a>).</p>
+<p>Kilomi uses location only to measure the distance of trips that you start. Nothing is recorded outside a trip. The “Fill in the town” option, which is on by default and you can turn off (see <a href="#town">Fill in the town</a>), asks Apple for the town at the start and end.</p>
 <p>When iOS asks, choose “Allow While Using App”. If “Always” is ever needed to start trips from CarPlay while your iPhone is locked, the app will tell you.</p>
 <p>You can see the permission’s status in Kilomi’s Settings → Status, and change it in iPhone Settings, under Kilomi. Without location permission you can still add trips by hand.</p>
 <h3 id="town">Fill in the town</h3>
@@ -59,6 +60,8 @@
 <p>Open Kilomi’s Settings and look at the Status section: it shows whether location and Live Activities are in order and whether the widget’s Start button is ready.</p>
 <p>Kilomi needs Live Activities to record: they are what lets the app keep measuring while your iPhone is locked. If they are off, the app does not start the trip and tells you why. Turn them on in the app’s settings (look for “Live Activities”).</p>
 <p>If you have reached the month’s free limit, a new trip can’t be started either (see <a href="#limit">Free limit and one-time purchase</a>).</p>
+<h3 id="closing-app">Can I close Kilomi during a trip?</h3>
+<p>You can lock your iPhone or use other apps: Kilomi keeps measuring. What you should not do is swipe it up and close it in the app switcher: iOS stops giving it the location and the trip goes unmeasured from that moment. If that happens, open Kilomi as soon as you can; when you finish, you can correct the distance and the time in the editor.</p>
 <h3 id="carplay">CarPlay: app and widget</h3>
 <p>In the car, Kilomi offers three things: its own CarPlay app, a widget and the trip’s Live Activity.</p>
 <p><strong>CarPlay app.</strong> Kilomi has its own icon on the CarPlay home screen. Its screen shows the trip in progress, with buttons to start it, end it and switch between work and personal, and the month’s summary.</p>
@@ -86,12 +89,12 @@
 <p>If your car connects over Bluetooth and has no CarPlay, search for Bluetooth instead of CarPlay and tap the “Bluetooth” row; in the block, tap “Any Device” and tick your car.</p>
 <p>If your car connects to CarPlay normally this should work, but we can’t promise it in every car. Button names may differ slightly between iOS versions and triggers. With the iPhone locked, the “Always” location permission may be needed; the app will tell you.</p>
 <h3 id="pause">Pausing automatic start</h3>
-<p>It’s for the days when you don’t want connecting to your car to start a trip, for example so you don’t use up the 5 free trips of the month on personal journeys.</p>
+<p>It’s for the days when you don’t want connecting to your car to start a trip, for example so you don’t use up the free trips of the month on personal journeys.</p>
 <p>You turn it off in Settings → Automatic start, with the “Shortcuts and Siri Actions” switch. With the switch off (“Automatic start is paused”), Kilomi’s Shortcuts and Siri actions won’t start or end trips: not when the car connects or disconnects (CarPlay or Bluetooth), not by voice, not when you run them yourself, and they show no error. The buttons in the app, the widget and CarPlay keep working, and forgotten trips still end on their own.</p>
 <p>The pause lasts until you turn it back on: a notice with a “Turn Back On” button stays on the main screen and the widget shows a pause symbol. On the main screen the switch only appears if you have already used an automation.</p>
 <h3 id="limit">Free limit and one-time purchase</h3>
-<p>Kilomi is free for up to 5 trips per month, with every feature. Every trip that starts in that month counts: work or personal, recorded or added by hand.</p>
-<p>The limit counts trips created, not trips left: if you delete a trip, delete a whole day or merge several trips, the slot is not given back and they keep counting in that month.</p>
+<p>Kilomi is free, with every feature: 10 trips in your first month, then 5 a month. The first month is the calendar month in which you first use Kilomi; if you already had it installed, it is the month you open the version that includes this limit. Every trip that starts in each month counts: work or personal, recorded or added by hand.</p>
+<p>The limit counts trips created, not trips left: if you delete a trip, delete a whole day or merge several trips, the slot is not given back and they keep counting in that month. It is not given back either if you delete Kilomi and install it again on the same iPhone: so the limit does not reset, Kilomi keeps in that iPhone’s keychain the month you started using it and an internal code for each counted trip, with no dates, places or distances (more detail in the <a href="privacy.html">privacy policy</a>).</p>
 <p>The full version is a one-time payment, with no subscription, and has no trip limit. You buy it inside the app, in Settings → Full version → See full version, and it is shared with Family Sharing. The App Store shows the price before you buy, and it depends on the country. There are no accounts or sign-ups: the purchase goes with your Apple Account.</p>
 <p>Even when you reach the limit, your saved trips can always be viewed, edited and exported.</p>
 <p>Apple handles the payment. A refund is requested from Apple, at reportaproblem.apple.com; Apple explains how in <a href="https://support.apple.com/en-us/118223" rel="noopener noreferrer">Request a refund for apps or content that you bought from Apple</a>.</p>
@@ -99,19 +102,19 @@
 <p>If you change iPhone or reinstall Kilomi, open Settings → Full version and tap “Restore Purchases” (it is also on the full-version screen). Use the same Apple Account you bought with.</p>
 <p>If you see “No purchases found”, that Apple Account doesn’t have the full version: check which account your iPhone is signed in with.</p>
 <h3 id="export">Export your data</h3>
-<p>In Trips, go to the month you want, tap “More actions” and choose “Share report as PDF” or “Share report as CSV”. The report leaves your iPhone only when you share it, and goes to the destination you choose.</p>
+<p>In Trips, go to the month you want, tap “More actions” and choose “Share report as PDF” or “Share report as CSV”. Kilomi creates the report on your iPhone and opens the iOS share sheet; it goes only to the destination you choose there. Kilomi itself sends it nowhere.</p>
 <p>The report includes the month’s work trips: date, origin, destination, distance, purpose and amount. Personal trips are not included. If in the same menu you choose “View by” → “Days”, the report has one line per day instead of one per trip, with the same totals.</p>
 <p>The PDF includes your details (name, company or tax ID, vehicle or plate) only if you turn on “Include my details in the report” in Settings → Report details. The CSV never includes them.</p>
 <h3 id="days">View by days and merge trips</h3>
 <p>In Trips, tap “More actions” and choose “View by” → “Days” to see the month day by day. Tap a day to see its trips, which you can edit, and an optional “Purpose of the day” that is saved to every work trip of that day.</p>
-<p>To merge trips, open a day, tap “Day actions” (the three dots) and choose “Merge Trips”. Select at least two finished trips of the same type (work or personal) and with the same rate. They become a single trip, from the first one’s departure to the last one’s arrival, with their distances added up.</p>
+<p>To merge trips, open a day, tap “Day actions” (the three dots) and choose “Merge Trips”. You can also touch and hold a trip in the list and choose “Merge with Other Trips That Day…”. Select at least two finished trips of the same type (work or personal) and with the same rate. They become a single trip, from the first one’s departure to the last one’s arrival, with their distances added up.</p>
 <p>Before you confirm, the app tells you what changes: the places in between are lost and this can’t be undone. A merged trip shows no duration, and the day’s amount can vary by a cent; if it changes, the app shows it to you before you confirm.</p>
 <h3 id="delete">Delete your data</h3>
 <p>All the data is on your iPhone; we have none of it, so there is nothing to ask us to delete. While “Fill in the town” is on, Apple receives the start and end coordinates of each trip and handles them under its policy (see <a href="#town">Fill in the town</a>).</p>
 <ul>
 <li><strong>A trip:</strong> in the list, swipe it left and tap “Delete” (or touch and hold it and choose “Delete”). This can’t be undone.</li>
 <li><strong>A whole day:</strong> in “View by” → “Days”, swipe the day left and tap “Delete” (or touch and hold it and choose “Delete Day”). Inside a day, “Day actions” → “Delete Day”. Every finished trip of that day is deleted, work and personal; the app asks you to confirm and this can’t be undone.</li>
-<li><strong>A remembered place:</strong> in Settings → Remembered places, swipe it left and tap “Delete”. Deleting a place doesn’t change existing trips.</li>
+<li><strong>A remembered place:</strong> in Settings → Remembered places, swipe it left and tap “Delete”, or touch and hold it and choose “Delete”. If you only want to rename it, tap it. Deleting a place doesn’t change existing trips.</li>
 <li><strong>Everything:</strong> delete Kilomi from your iPhone. This removes the data stored on the iPhone; backups you made earlier and reports you already shared remain until you delete them.</li>
 </ul>
 </main>
